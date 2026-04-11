@@ -1,0 +1,6 @@
+"""
+Configuration initialization module.
+"""
+
+
+pass

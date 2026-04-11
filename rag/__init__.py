@@ -1,0 +1,6 @@
+"""
+RAG initialization module.
+"""
+
+
+pass

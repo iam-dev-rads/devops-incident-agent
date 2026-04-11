@@ -1,0 +1,107 @@
+[
+  {
+    "timestamp": "2024-03-20T10:00:00Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "Service started successfully",
+    "metadata": { "host": "gw-01", "pod_name": "api-gateway-78df" }
+  },
+  {
+    "timestamp": "2024-03-20T10:05:00Z",
+    "level": "INFO",
+    "service": "postgres",
+    "message": "Database healthy. active_connections: 45",
+    "metadata": { "host": "db-01", "pod_name": "postgres-0" }
+  },
+  {
+    "timestamp": "2024-03-20T10:10:00Z",
+    "level": "WARN",
+    "service": "postgres",
+    "message": "Slow query detected in billing module",
+    "metadata": { "host": "db-01", "pod_name": "postgres-0", "duration_ms": 1200 }
+  },
+  {
+    "timestamp": "2024-03-20T10:12:00Z",
+    "level": "WARN",
+    "service": "postgres",
+    "message": "Connection pool reaching capacity limits",
+    "metadata": { "host": "db-01", "pod_name": "postgres-0", "retry_count": 2 }
+  },
+  {
+    "timestamp": "2024-03-20T10:14:00Z",
+    "level": "ERROR",
+    "service": "postgres",
+    "message": "Failed to acquire lock for transaction TX-992",
+    "metadata": { "host": "db-01", "pod_name": "postgres-0", "error_code": "PG-503" }
+  },
+  {
+    "timestamp": "2024-03-20T10:15:00Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "Upstream service timeout on /v1/billing/process",
+    "metadata": { "host": "gw-01", "pod_name": "api-gateway-78df", "duration_ms": 5000 }
+  },
+  {
+    "timestamp": "2024-03-20T10:16:00Z",
+    "level": "ERROR",
+    "service": "postgres",
+    "message": "Connection terminated unexpectedly by peer",
+    "metadata": { "host": "db-01", "pod_name": "postgres-0", "error_code": "ECONNRESET" }
+  },
+  {
+    "timestamp": "2024-03-20T10:17:00Z",
+    "level": "CRITICAL",
+    "service": "postgres",
+    "message": "Database instance unresponsive to health checks",
+    "metadata": { "host": "db-01", "pod_name": "postgres-0" }
+  },
+  {
+    "timestamp": "2024-03-20T10:18:00Z",
+    "level": "CRITICAL",
+    "service": "api-gateway",
+    "message": "Circuit breaker OPEN for postgres service",
+    "metadata": { "host": "gw-01", "pod_name": "api-gateway-78df" }
+  },
+  {
+    "timestamp": "2024-03-20T10:19:00Z",
+    "level": "ERROR",
+    "service": "redis",
+    "message": "Failed to persist session to cache: connection refused",
+    "metadata": { "host": "cache-01", "pod_name": "redis-master-0", "error_code": "REDIS-01" }
+  },
+  {
+    "timestamp": "2024-03-20T10:20:00Z",
+    "level": "CRITICAL",
+    "service": "api-gateway",
+    "message": "503 Service Unavailable returned for all incoming traffic",
+    "metadata": { "host": "gw-01", "pod_name": "api-gateway-78df", "error_code": 503 }
+  },
+  {
+    "timestamp": "2024-03-20T10:21:00Z",
+    "level": "ERROR",
+    "service": "postgres",
+    "message": "Out of memory (OOM) killer invoked on process 1234",
+    "metadata": { "host": "db-01", "pod_name": "postgres-0" }
+  },
+  {
+    "timestamp": "2024-03-20T10:22:00Z",
+    "level": "CRITICAL",
+    "service": "postgres",
+    "message": "FATAL: kernel panic during page fault",
+    "metadata": { "host": "db-01", "pod_name": "postgres-0" }
+  },
+  {
+    "timestamp": "2024-03-20T10:23:00Z",
+    "level": "INFO",
+    "service": "monitoring",
+    "message": "Alert triggered: API Error Rate > 90%",
+    "metadata": { "host": "mon-01", "pod_name": "prometheus-server-0" }
+  },
+  {
+    "timestamp": "2024-03-20T10:25:00Z",
+    "level": "CRITICAL",
+    "service": "api-gateway",
+    "message": "Global outage confirmed. Downstream dependency failure.",
+    "metadata": { "host": "gw-01", "pod_name": "api-gateway-78df" }
+  }
+]
